@@ -65,54 +65,6 @@ const SITE_CATEGORIES = [
 /* ---------- The articles ---------- */
 const SITE_ARTICLES = [
    {
-  id: "habits-without-willpower",
-  title: "How to Build Habits Without Depending on Willpower",
-  description: "The people with the most self-control seem to use it the least. What research on temptation, ego depletion, cues, friction, commitment devices and defaults shows about building habits that do not rely on willpower.",
-  category: "growth",
-  readingTime: 12,
-  date: "2026-12-31",
-  file: "article-habits-without-willpower.html",
-  featured: false,
-  keywords: ["willpower", "self-control", "habits", "habit formation", "ego depletion", "temptation", "friction", "environment design", "habit stacking", "commitment devices", "temptation bundling", "defaults", "New Year's resolutions", "behavioural economics"],
-  related: ["abandon-new-habits", "motivation-unreliable", "perfect-routine"]
-},
-   {
-  id: "antibiotic-course",
-  title: "“Finish the Whole Course”: Is the Antibiotic Rule Actually True?",
-  description: "Stop antibiotics early and the germs come back stronger, or so we were told. A 2017 BMJ analysis questioned the rule. What the trials show, where the full course still matters, and India’s bigger problem with antibiotics sold without prescription.",
-  category: "medicine",
-  readingTime: 11,
-  date: "2026-12-29",
-  file: "article-finish-antibiotic-course.html",
-  featured: false,
-  keywords: ["antibiotics", "finish the course", "complete the course", "antibiotic resistance", "AMR", "superbugs", "BMJ 2017", "short-course antibiotics", "Alexander Fleming", "tuberculosis", "rheumatic fever", "over-the-counter antibiotics", "Schedule H1", "Operation AMRITH"],
-  related: ["penicillin-second-discovery", "medicine-expiry", "h-pylori"]
-},
-   {
-  id: "breakfast-most-important-meal",
-  title: "“Breakfast Is the Most Important Meal of the Day.” Who Said So?",
-  description: "We hear it from parents, teachers and cereal boxes. The line began in a magazine edited by a cereal pioneer and spread through advertising. What happens when scientists actually test it?",
-  category: "myths",
-  readingTime: 10,
-  date: "2026-12-27",
-  file: "article-breakfast-most-important-meal.html",
-  featured: false,
-  keywords: ["breakfast", "most important meal", "Kellogg", "cereal", "Edward Bernays", "skipping breakfast", "weight loss", "intermittent fasting", "nutrition myths", "school breakfast", "Tamil Nadu breakfast scheme", "PM POSHAN", "confounding", "randomised controlled trial"],
-  related: ["simpsons-paradox", "medicine-expiry", "question-belief-respectfully"]
-},
-   {
-  id: "busyness-vs-productivity",
-  title: "How to Stop Confusing Busyness With Productivity",
-  description: "A day packed with messages, meetings and small tasks can feel like hard work and still leave nothing important done. Why our minds mistake motion for progress, and how to tell the two apart.",
-  category: "growth",
-  readingTime: 11,
-  date: "2026-12-25",
-  file: "article-busyness-vs-productivity.html",
-  featured: false,
-  keywords: ["productivity", "busyness", "time management", "focus", "multitasking", "task switching", "attention", "urgency", "Eisenhower matrix", "working hours", "70-hour work week", "burnout", "deep work", "study habits"],
-  related: ["abandon-new-habits", "economics-of-free", "simpsons-paradox"]
-},
-   {
   id: "spices-reshaped-world",
   title: "How Spices Helped Reshape the World",
   description: "Pepper in a pharaoh’s nose, Rome’s pepper bill, the voyages of Columbus and da Gama, the first tradable shares, a massacre in the Banda Islands and the chilli’s arrival in India.",
