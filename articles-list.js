@@ -64,6 +64,18 @@ const SITE_CATEGORIES = [
 
 /* ---------- The articles ---------- */
 const SITE_ARTICLES = [
+  {
+    id: "iron-stores",
+    title: "Your Body’s Iron Savings: Why Pomegranate Barely Counts, and What Does",
+    description: "How the body banks iron as ferritin and haemosiderin, which Indian foods really contain it, what helps or blocks absorption, and how much calcium matters when you take iron tablets.",
+    category: "medicine",
+    readingTime: 14,
+    date: "2026-12-25",
+    file: "article-iron-stores.html",
+    featured: false,
+    keywords: ["iron", "ferritin", "haemosiderin", "hemosiderin", "haemoglobin", "anaemia", "iron deficiency", "pomegranate", "spinach", "jaggery", "dates", "halim", "til", "haem iron", "non-haem iron", "vitamin C", "calcium", "tea", "iron tablets", "hepcidin", "SAMPADA"],
+    related: ["medicine-timing", "h-pylori", "period-myths"]
+  },
    {
   id: "spices-reshaped-world",
   title: "How Spices Helped Reshape the World",
