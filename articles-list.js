@@ -65,6 +65,18 @@ const SITE_CATEGORIES = [
 /* ---------- The articles ---------- */
 const SITE_ARTICLES = [
   {
+    id: "tragedy-of-the-commons",
+    title: "The Tragedy of the Commons: Is Sharing Really Doomed?",
+    description: "Why shared pastures, seas and groundwater get ruined, and why they often do not. From Garrett Hardin’s famous essay to Newfoundland’s cod, Punjab’s falling water table, and the villages that taught Elinor Ostrom how sharing works.",
+    category: "society",
+    readingTime: 12,
+    date: "2026-12-27",
+    file: "article-tragedy-of-the-commons.html",
+    featured: false,
+    keywords: ["tragedy of the commons", "Garrett Hardin", "Elinor Ostrom", "commons", "open access", "overfishing", "Newfoundland cod", "groundwater", "Punjab", "Hiware Bazar", "Ralegan Siddhi", "van panchayat", "enclosure", "cooperation", "Montreal Protocol", "economics", "environment"],
+    related: ["economics-of-free", "goodhart", "clair-patterson-lead"]
+  },
+  {
     id: "iron-stores",
     title: "Your Body’s Iron Savings: Why Pomegranate Barely Counts, and What Does",
     description: "How the body banks iron as ferritin and haemosiderin, which Indian foods really contain it, what helps or blocks absorption, and how much calcium matters when you take iron tablets.",
