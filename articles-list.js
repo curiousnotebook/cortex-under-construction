@@ -65,6 +65,18 @@ const SITE_CATEGORIES = [
 /* ---------- The articles ---------- */
 const SITE_ARTICLES = [
   {
+    id: "feynman-technique",
+    title: "The Feynman Technique: Can You Explain It Simply?",
+    description: "Explaining an idea in plain words is one of the most popular study tips on the internet. Did Richard Feynman really invent it, does it work, and when does “simple” go wrong?",
+    category: "growth",
+    readingTime: 11,
+    date: "2026-12-29",
+    file: "article-feynman-technique.html",
+    featured: false,
+    keywords: ["Feynman technique", "Richard Feynman", "learning", "studying", "explain simply", "self-explanation", "learning by teaching", "illusion of explanatory depth", "retrieval practice", "curse of knowledge", "understanding", "study tips", "AI and learning", "Scott Young"],
+    related: ["learning", "intelligent-false-beliefs", "question-belief-respectfully"]
+  },
+  {
     id: "tragedy-of-the-commons",
     title: "The Tragedy of the Commons: Is Sharing Really Doomed?",
     description: "Why shared pastures, seas and groundwater get ruined, and why they often do not. From Garrett Hardin’s famous essay to Newfoundland’s cod, Punjab’s falling water table, and the villages that taught Elinor Ostrom how sharing works.",
