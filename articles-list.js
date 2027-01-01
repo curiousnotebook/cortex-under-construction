@@ -64,6 +64,18 @@ const SITE_CATEGORIES = [
 
 /* ---------- The articles ---------- */
 const SITE_ARTICLES = [
+     {
+    id: "delhi-durbar-famine",
+    title: "The Empire’s Party During a Famine: What the 1877 Delhi Durbar Really Cost",
+    description: "On 1 January 1877, Queen Victoria was proclaimed Empress of India at a lavish gathering in Delhi while famine spread across the south. What did the party really cost, and what does a government’s spending say about its priorities?",
+    category: "society",
+    readingTime: 9,
+    date: "2027-01-01",
+    file: "article-delhi-durbar-famine.html",
+    featured: false,
+    keywords: ["Delhi Durbar", "Imperial Assemblage", "1877", "Queen Victoria", "Empress of India", "Lord Lytton", "Great Famine", "Madras famine", "famine relief", "Temple wage", "Richard Temple", "William Digby", "Bihar famine", "El Niño", "British Raj", "government spending", "priorities"],
+    related: ["goodhart", "spices-reshaped-world", "tragedy-of-the-commons"]
+  },
   {
     id: "feynman-technique",
     title: "The Feynman Technique: Can You Explain It Simply?",
